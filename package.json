@@ -1,0 +1,16 @@
+{
+    "name": "sap-ui5-walkthrough",
+      "version": "1.0.0",
+        "main": "index.js",
+          "scripts": {
+              "test": "echo \"Error: no test specified\" && exit 1",
+                  "build": "ui5 build --all --clean-dest",
+                      "serve-dist": "ws --compress -d dist --open"
+                        },
+                          "author": "",
+                            "license": "ISC",
+                              "description": "",
+                                "devDependencies": {
+                                    "local-web-server": "^5.4.0"
+                                      }
+}
